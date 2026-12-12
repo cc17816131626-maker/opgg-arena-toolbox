@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-11-16.24.1",
+  "version": "2026-12-12-16.24.1",
   "patch": "16.24.1",
-  "generatedAt": "2026-12-11T17:44:23.648Z",
-  "dataUrl": "https://github.com/cc17816131626-maker/opgg-arena-toolbox/releases/download/2026-12-11-16.24.1/arena-data.json.gz",
-  "sha256": "71d47b81a50e526fd684b86ea47016cfe9a8072cbf501ce99852e0552ea26c1a",
-  "sizeBytes": 649742
+  "generatedAt": "2026-12-12T16:35:35.105Z",
+  "dataUrl": "https://github.com/cc17816131626-maker/opgg-arena-toolbox/releases/download/2026-12-12-16.24.1/arena-data.json.gz",
+  "sha256": "eae7ee90b4e720805ae59130cdcee2e54ac94c416b3d0c2d49d6fed41e9a3b72",
+  "sizeBytes": 673767
 }
